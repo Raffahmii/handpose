@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+photo/
+photos/
+output/
+handpose-setup/
+*.mp4
+*.jpg
+*.jpeg
+*.png
+*.zip
+point.md
